@@ -1,0 +1,91 @@
+/* style.css - our own CSS. Bootstrap and Tailwind handle the rest. */
+
+:root {
+    --green: #1e3a34;
+    --saffron: #e0a526;
+    --paper: #f7f6f2;
+    --ink: #222222;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Fraunces", Georgia, serif;
+}
+
+/* ---------- Navbar ---------- */
+.navbar { background: var(--green); }
+.navbar .nav-link.active {
+    color: var(--saffron);
+    border-bottom: 2px solid var(--saffron);   /* highlights the current page */
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background: var(--green);
+    color: white;
+    padding: 6rem 0;
+}
+.hero h1 { font-size: 3rem; max-width: 18ch; }
+.hero p  { max-width: 45ch; }
+
+/* ---------- Flexbox: "how it works" steps ---------- */
+.steps {
+    display: flex;
+    flex-wrap: wrap;          /* wraps on small screens */
+    gap: 1.5rem;
+}
+.step {
+    flex: 1 1 220px;          /* grow, shrink, start at 220px wide */
+    border-left: 4px solid var(--saffron);
+    padding-left: 1rem;
+}
+
+/* ---------- Flexbox: chef profiles ---------- */
+.chef {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+.chef img { max-width: 100%; height: auto; border-radius: 8px; }
+.chef div { flex: 1 1 300px; }
+
+/* ---------- CSS Grid: menu cards ---------- */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* as many columns as fit */
+    gap: 1.5rem;
+}
+.menu-courses { padding-left: 1.2rem; }
+
+/* ---------- CSS Grid: gallery ---------- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+.gallery-grid img { width: 100%; height: auto; display: block; border-radius: 6px; }
+.gallery-grid figcaption { font-size: 0.9rem; color: #555; }
+
+/* On tablets and phones the gallery uses fewer columns */
+@media (max-width: 768px) {
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 2.2rem; }
+}
+@media (max-width: 480px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Footer ---------- */
+#site-footer {
+    background: var(--green);
+    color: white;
+    margin-top: 4rem;
+}
