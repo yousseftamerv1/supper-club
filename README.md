@@ -150,7 +150,7 @@ supper-club/
 │
 ├── css/style.css          # Custom CSS: variables, Grid, Flexbox, media queries
 ├── js/main.js             # Filter, validation, live total
-└── images/                # Gallery and chef images (replace the placeholders)
+└── images/                # Gallery and chef images
 ```
 
 ---
