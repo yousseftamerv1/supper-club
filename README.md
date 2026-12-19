@@ -201,18 +201,7 @@ Admin ──► admin/login.php ──► session ──► admin/index.php
 
 ---
 
-## 🗺️ Possible Improvements
-
-- Email notifications when a reservation is confirmed or cancelled
-- Seat limits per dinner so a dinner can sell out
-- Add, edit and delete dinners from the admin page
-- CSRF tokens on the admin forms
-- Pagination and search in the admin table
-
----
-
-
-Web Development Course Project, [Your University], 2026/2027
+Web Development Course Project, 2026/2027
 
 ---
 
