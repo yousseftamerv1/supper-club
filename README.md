@@ -124,8 +124,6 @@ $dbname = "supper_club";
 |---|---|
 | `admin` | `admin123` |
 
-> ⚠️ These are the defaults for a **local** setup only. Change this password before putting a site online, and never use it on the public site.
-
 ---
 
 ## 📁 Project Structure
