@@ -206,11 +206,8 @@ Admin ──► admin/login.php ──► session ──► admin/index.php
 
 ## 🧩 Good to Know
 
-- **Tailwind + Bootstrap together:** both frameworks have a class called `collapse`, which would hide the navbar. The project avoids this by giving Tailwind a `tw-` prefix and turning off its style reset (see `includes/header.php`).
 - **No emails are sent.** Confirming or cancelling a reservation only changes its status in the database.
-- **Images are placeholders.** Replace the SVG files in `images/` with real photos and update the file names in `gallery.php` and `chefs.php` if the extensions change.
-- **Prices are in EGP** and the dinners are sample content. Edit them in `includes/menus.php`.
-
+  
 ---
 
 Web Development Course Project, 2026/2027
