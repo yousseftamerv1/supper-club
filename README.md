@@ -15,17 +15,27 @@
 
 *A different dinner, every two weeks. Pick a themed menu, reserve your seats, show up hungry.*
 
-[Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Project Structure](#-project-structure) • [How It Works](#-how-it-works) • [Security](#-security)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Online-44cc11?style=for-the-badge&logo=googlechrome&logoColor=white)](http://supper-club.freehosting.dev)
+
+[Live Demo](#-live-demo) • [Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Project Structure](#-project-structure) • [How It Works](#-how-it-works) • [Security](#-security)
 
 </div>
+
+---
+
+## 🌍 Live Demo
+
+The site is deployed and open to the public:
+
+### 👉 [supper-club.freehosting.dev](http://supper-club.freehosting.dev)
+
+Browse the menus, then try the reservation form. The admin area is at `/admin/login.php` and is for staff only.
 
 ---
 
 ## 📖 About
 
 **The Wandering Table** is a multi-page website for a rotating pop-up supper club. Visitors can browse themed dinner menus, read the chefs' stories, look at photos from past dinners, and reserve seats through an online form. The reservations are saved in a MySQL database, and the club owner manages them from a password-protected admin page.
-
-The project was built as a full-stack web development course project and deliberately uses **plain, beginner-friendly code** (no frameworks on the PHP or JavaScript side) so every line can be read, explained and discussed.
 
 ---
 
@@ -113,6 +123,8 @@ $dbname = "supper_club";
 | Username | Password |
 |---|---|
 | `admin` | `admin123` |
+
+> ⚠️ These are the defaults for a **local** setup only. Change this password before putting a site online, and never use it on the public site.
 
 ---
 
