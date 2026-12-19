@@ -114,8 +114,6 @@ $dbname = "supper_club";
 |---|---|
 | `admin` | `admin123` |
 
-> ⚠️ **Change this password before putting the site online.** Generate a new hash with `password_hash("your-password", PASSWORD_DEFAULT)` and update the `admins` table in phpMyAdmin.
-
 ---
 
 ## 📁 Project Structure
