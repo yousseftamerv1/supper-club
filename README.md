@@ -11,11 +11,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-Semantic-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-Grid%20%26%20Flexbox-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![Language](https://img.shields.io/badge/Language-PHP_8.x-777BB4?logo=php&logoColor=white)
-![Database](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white)
-![Frontend](https://img.shields.io/badge/Frontend-Bootstrap_5-C2185B?logo=bootstrap&logoColor=white)
-![Styling](https://img.shields.io/badge/Styling-Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-MVP_Completed-44cc11)
 
 *A different dinner, every two weeks. Pick a themed menu, reserve your seats, show up hungry.*
